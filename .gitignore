@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+**/constants.js
+**/.venv/
+**/node_modules/
+*.pem
+*.p12
+id_rsa*
+strava_oauth.py
